@@ -2,7 +2,7 @@
 program to compress XML files
 
 
-![Example](https://www.dropbox.com/s/ggppfophwybwam0/exi%20example.PNG?dl=0)
+![](http://imgur.com/YGlunea)
 
 
 ***
